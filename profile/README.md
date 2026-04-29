@@ -4,7 +4,7 @@
 
 LocalWard exists to rebuild trust in browser software.
 
-We create a network of small, focused tools that users can rely on without second guessing what they do, who controls them, or how they evolve over time.
+We create a network of small, focused tools that users can rely on without second-guessing what they do, who controls them, or how they evolve over time.
 
 Our commitment is simple:
 
@@ -44,15 +44,32 @@ Extensions are not sold or transferred. What you install is what you continue to
 
 ### 3. Transparent Behavior
 
-No hidden data collection, no unclear permissions, no silent changes in functionality.
+No hidden data collection, no unclear permissions, no silent changes in functionality. Every tool documents its data flow plainly.
 
-### 4. Privacy First
+### 4. Local-First, Privacy-First
 
-No third-party analytics, no tracking, no unnecessary data access.
+Local is the default. Data stays on your machine unless you explicitly opt into a server feature. When server components exist, they are open source, self-hostable, and the user owns the decision.
 
 ### 5. Long-Term Maintenance
 
 A sustainable model ensures tools remain updated, secure, and compatible.
+
+---
+
+## Trust Model
+
+LocalWard is **local-first and privacy-first — not local-only**.
+
+When a feature needs to reach beyond the user's machine, it follows a defined ladder:
+
+1. **Local** — data lives on your device. The default.
+2. **Self-hosted** — you run the open-source server on your own hardware.
+3. **Third-party opt-in** — you provide your own credentials. We don't proxy.
+4. **LocalWard-hosted** — a convenience tier; open-source code, encrypted where possible, never required.
+
+Non-negotiables across all tiers: server components are open source, remote data is encrypted client-side where the data model allows, users can always export everything and walk away, and no telemetry without explicit opt-in.
+
+See [PRINCIPLES.md](./PRINCIPLES.md) for the full document.
 
 ---
 
@@ -85,7 +102,7 @@ Each tool must justify its existence and remain maintainable over time.
 ## Development Philosophy
 
 * Minimize permissions by default
-* Prefer local processing over remote services
+* Local-first; remote is opt-in, disclosed, and self-hostable
 * Make behavior easy to inspect and understand
 * Avoid dependencies that introduce risk
 * Ship only when behavior is predictable and stable
@@ -111,11 +128,11 @@ Trust is not a feature. It is the product.
 
 LocalWard is the parent organization.
 
-Individual tools will be released under a consistent naming system:
+Individual tools are released under a consistent naming system:
 
-* LocalWard Link Inspector
-* LocalWard Cookie Controller
-* LocalWard Permission Monitor
+* LocalWard BrowseLog
+* LocalWard SaveChats
+* LocalWard Webhooks for Obsidian
 
 Each tool is independent, but part of the same trusted network.
 
@@ -123,7 +140,7 @@ Each tool is independent, but part of the same trusted network.
 
 ## Status
 
-Early stage. Initial extensions and shared infrastructure are in development.
+Active development. See individual repos for current status.
 
 ---
 
